@@ -9,7 +9,7 @@ Computer science student at Oregon State University interested in software devel
 **Platform:** Google Skills  
 **Credential:** Course completion badge
 
-[View course](https://www.skills.google/course_templates/536)
+<img width="707" height="268" alt="image" src="https://github.com/user-attachments/assets/67cb9f2c-c17d-46fe-9d21-45543c13926a" />
 
 Through this course, I learned to:
 
