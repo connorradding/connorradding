@@ -1,16 +1,22 @@
-## Hi there 👋
+# Connor Radding
 
-<!--
-**connorradding/connorradding** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer science student at Oregon State University interested in software development with artificial intelligence
 
-Here are some ideas to get you started:
+## Certifications and Course Completions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Introduction to Generative AI — Google Cloud
+**Completed:** November 2026  
+**Platform:** Google Skills  
+**Credential:** Course completion badge
+
+[View course](https://www.skills.google/course_templates/536)
+
+Through this course, I learned to:
+
+- Distinguish generative AI models from discriminative models.
+- Explain foundation models and how they can be adapted for different tasks.
+- Understand how prompts and context guide AI-generated responses.
+- Recognize hallucinations and the importance of verifying generated content.
+- Identify applications of generative AI in software development.
+
+I plan to apply these concepts when evaluating AI features for future software projects, with an emphasis on clear prompts, useful applications, and accurate results.
